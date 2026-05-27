@@ -1,0 +1,11 @@
+{
+  "name": "alsrd-pz1",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "report": "node reports/pz1/generate-report.mjs"
+  },
+  "dependencies": {
+    "docx": "^9"
+  }
+}
